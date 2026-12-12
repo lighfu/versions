@@ -1,5 +1,5 @@
 {
-  "version": "0.58.2",
-  "changelog": "メッシュ暗号化などでビルドが誤って停止する問題を修正し、同期パラメーター配送を追加しました。NDMF 1.13.1 以上が必要です。同梱クライアントは 0.24.0 です。",
-  "url": "https://github.com/lighfu/vpm/releases/tag/anti-ripping-v0.58.2"
+  "version": "0.59.0",
+  "changelog": "クライアントでビルドの進捗を確認し、アバター一覧から保護レポートやメッシュ・テクスチャのプレビューを開けるようになりました。Inspector の操作性とビルド時の容量チェックも改善しました。同梱クライアントは 0.28.0 です。",
+  "url": "https://github.com/lighfu/vpm/releases/tag/anti-ripping-v0.59.0"
 }
